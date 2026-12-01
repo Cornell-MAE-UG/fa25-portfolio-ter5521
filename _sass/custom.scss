@@ -122,6 +122,50 @@ footer {
   right: 0;
 }
 
+.project-content {
+  line-height: 1.75;
+}
+
+.project-content p,
+.project-content li {
+  margin-bottom: 1.1rem;
+}
+
+.project-content table {
+  display: block;
+  width: max-content;
+  min-width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  margin: 1.75rem 0 2rem;
+  border-collapse: collapse;
+}
+
+.project-content th,
+.project-content td {
+  padding: 0.7rem 0.85rem;
+  border: 1px solid rgba($text-color, 0.2);
+  line-height: 1.5;
+  vertical-align: top;
+}
+
+.project-content th {
+  background-color: rgba($primary-color, 0.1);
+}
+
+.project-content tbody tr:nth-child(even) {
+  background-color: rgba($primary-color, 0.04);
+}
+
+.project-content mjx-container[display="true"] {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  margin: 1.5rem 0 !important;
+  padding: 0.35rem 0;
+}
+
 .inline-image {
   max-width: 350px;
   margin: 0px 25px 15px 25px;
