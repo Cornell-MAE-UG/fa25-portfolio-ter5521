@@ -10,7 +10,7 @@ image: "/assets/images/systemsphoto.png"
 
 ## Project Contents
 
-Below is my groups final report on the system dynamics concepts involved in the heart's everyday function.
+Below is my group's final report modeling the system dynamics of healthy and diseased hearts, along with active medication control.
 
 <iframe
   src="{{ "/assets/MAE3260_FinalGroupWork.docx.pdf" | relative_url }}"
